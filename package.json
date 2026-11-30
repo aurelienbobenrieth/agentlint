@@ -38,7 +38,7 @@
     "@tanstack/intent": "catalog:",
     "effect": "catalog:",
     "knip": "6.45.0",
-    "npm": "12.2.2",
+    "npm": "12.2.3",
     "oxfmt": "0.78.0",
     "oxlint": "1.93.0",
     "publint": "0.3.25"
